@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>HW3 – Cristina Esteva</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; line-height: 1.6; margin: 1.25rem; }
+    header, section, footer { max-width: 900px; margin: 0 auto 2rem; }
+    nav ul { padding-left: 1.25rem; }
+    figure { margin: 1rem 0; }
+    .back-to-top { display: inline-block; margin-top: 1rem; }
+    hr { margin: 2rem 0; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <h1>Hi, I'm Cristina Esteva</h1>
+    <p>
+      This is my HW3 page. I reworked my HW2 content using Lecture 3 elements:
+      lists, hyperlinks, images, and in-page anchors.
+    </p>
+
+    <!-- Unordered list (Table of contents / internal links) -->
+    <nav aria-label="Table of contents">
+      <ul>
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#school">School Information</a></li>
+        <li><a href="#hobbies">Hobbies / Movies / Interests</a></li>
+        <li><a href="#work">Work / Dream Job</a></li>
+        <li><a href="#contact">Contact / Links</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <section id="intro">
+    <h2>Intro</h2>
+    <p>
+      I’m a computer science student who enjoys building small apps and learning how systems work.
+      Below is my internal image (SEN logo).
+    </p>
+
+    
+    <figure>
+      <img src="assets/images/logo.png" alt="logo" width="360">
+      <figcaption>Internal image loaded from <code>assets/images/profile.jpg</code>.</figcaption>
+    </figure>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
+    <hr>
+  </section>
+
+  <section id="school">
+    <h2>School Information</h2>
+    <p>
+      Field of study: <b>Computer Science</b><br>
+      Favorite subjects: <i>Differential Equations, Data Science, Linear Algebra</i><br>
+      Research interests: data analytics.
+    </p>
+
+    <!-- ORDERED list -->
+    <h3>Courses I’ve taken (Ordered List)</h3>
+    <ol>
+      <li>Programming 1</li>
+      <li>Data Structures</li>
+      <li>Database Systems</li>
+      <li>Computer Architecture</li>
+    </ol>
+
+    <!-- NESTED list -->
+    <h3>Deep-Dive Areas (Nested List)</h3>
+    <ul>
+      <li>Web Development
+        <ol>
+          <li>Accessibility</li>
+          <li>Performance</li>
+          <li>Security</li>
+        </ol>
+      </li>
+      <li>Mobile Development
+        <ul>
+          <li>Android studio</li>
+          <li>Assets & activities</li>
+        </ul>
+      </li>
+    </ul>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
+    <hr>
+  </section>
+
+  <section id="hobbies">
+    <h2>Hobbies / Movies / Interests</h2>
+
+    <!-- UNORDERED list -->
+    <h3>Things I enjoy (Unordered List)</h3>
+    <ul>
+      <li>Gaming with friends</li>
+      <li>Watching movies</li>
+      <li>Math</li>
+      <li>Trying out new restaurants</li>
+    </ul>
+
+    <!-- EXTERNAL image (hotlinked) -->
+    <figure>
+      <img
+        src="https://our.utsa.edu/wp-content/uploads/2025/08/ut-san-antonio-regental-logo.svg"
+        alt="utsa logo" width="360">
+      <figcaption>External image.</figcaption>
+    </figure>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
+    <hr>
+  </section>
+
+  <section id="work">
+    <h2>Work / Dream Job</h2>
+    <p>
+      I’m focused on school and personal projects right now. My dream job is to work as a data analyst at a bank.
+    </p>
+
+    <!-- Absolute external hyperlink -->
+    <p>
+      I learn web concepts from
+      <a href="https://web.dev/learn/html" target="_blank" rel="noopener noreferrer">Web Dev</a>.
+    </p>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
+    <hr>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Links</h2>
+    <p>
+      Email: <a href="mailto:you@example.com">cristinaaee20@gmail.com</a><br>
+      Find me on <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+    </p>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
+  </section>
+
+  <footer>
+    <hr>
+    <p>&copy; 2025 Cristina Esteva</p>
+  </footer>
+</body>
+</html>
+
